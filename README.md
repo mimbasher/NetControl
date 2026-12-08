@@ -26,6 +26,10 @@
   <sub>Android 15 or newer. Needs <a href="https://github.com/RikkaApps/Shizuku">Shizuku</a>, but only while you change a block.</sub>
 </p>
 
+<h3 align="center">
+  If you like this project, please <a href="../../stargazers">star it</a> 🌟 and consider <a href="https://github.com/sponsors/mimbasher">sponsoring</a>!
+</h3>
+
 <p align="center">
   <img src="docs/apps.png" width="265" alt="App list with Shizuku connected">
   <img src="docs/blocked.png" width="265" alt="Blocked apps showing kernel enforcement">
@@ -127,6 +131,3 @@ emulator can tell us how your phone behaves. If it works, or if it does not,
 please [file a device report](../../issues/new). Even a one line "works as
 documented on <model>, Android <version>" genuinely helps.
 
-<h3 align="center">
-  If you like this project, please <a href="../../stargazers">star it</a> 🌟
-</h3>
